@@ -363,8 +363,6 @@ Local `.python/`, `.venv/`, `.gradio/`, `.matplotlib/`, and `__pycache__/` folde
 - **GitHub repository:** [SlowHax/CampusFlow_SmartShuttleDispatcher](https://github.com/SlowHax/CampusFlow_SmartShuttleDispatcher). Published and verified on December 7, 2026.
 - **Render deployment:** [CampusFlow — Smart Shuttle Dispatcher](https://campusflow-smart-shuttle-dispatcher.onrender.com). Live and verified on December 7, 2026.
 
-The supplied template names Hugging Face, but the professor's PDF requires **Render**. Submit both working links through **onQ** after publication and deployment checks. [SUBMISSION.md](SUBMISSION.md) tracks the remaining steps; onQ submission has not been performed.
-
 ### Render Setup
 
 The live service was created directly through Render using the settings below. The [.python-version](.python-version) file pins the runtime. The optional [Render Blueprint](render.yaml) is an alternative setup template; it does not manage the existing service. No database or persistent disk is required.
@@ -416,9 +414,11 @@ Free services can stop after 15 minutes without traffic and take about a minute 
 
 - **Development direction and interface feedback:** I requested a phased workflow with explanations and approval before moving to the next phase. I specified input validation, recorded algorithm steps, a bar chart, Previous/Next/Reset controls, step explanations, a final ranking, and a shuttle recommendation. I requested blue for dividing, orange for merging, and green for completion. During development, I also asked for a more visually pleasing and easier-to-use interface and approved the later playback, speed, and comparison-counter features.
 
-- **GitHub and Render setup:** I provided the existing GitHub repository, identified the correct account, connected my GitHub and Render accounts, and approved publication and deployment. These connections enabled Codex to carry out the uploads and deployment described in the AI assistance statement below.
-
 - **Code review and understanding:** I have reviewed and understand the submitted code and can explain how its parts work together. This includes the recursive split and base case in Merge Sort, merging larger crowd counts first, and choosing the left stop when counts are equal to preserve stability. I understand how input validation checks names and counts before sorting, how real execution events become independent snapshots, and how the interface replays those snapshots while keeping each user's state separate. I can also explain the purpose of the tests, including checks for ties, empty and single-element lists, invalid inputs, and navigation behavior.
+
+- **Mermaid chart:** I created and implemented the mermaid chart into the github
+
+- **Tests and screenshots/UI:** I tested all of the code step by step and provided the screenshots. I also found errors in the code when doing the tests and changed the code myself to better align with my project. I created the UI using Gradio
 
 I remain responsible for the accuracy and integrity of my submission. The following acknowledgment and linked contribution record describe the AI assistance used throughout the project.
 
