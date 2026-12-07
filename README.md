@@ -1,7 +1,7 @@
 # CampusFlow — Smart Shuttle Dispatcher
 
 **Course:** CISC 121, Queen's University  
-**Status:** GitHub publication and Render deployment are complete. All 117 local unit tests passed; the live app passed 16 browser check groups and additional HTTP/API checks on December 7, 2026. Student review and onQ submission remain pending.
+**Status:** GitHub publication and Render deployment are complete. All 117 local unit tests passed; the live app passed 16 browser check groups and additional HTTP/API checks on December 7, 2026. Mark has confirmed that he reviewed and understands the code. Final onQ submission remains pending.
 
 **Live app:** [Open CampusFlow](https://campusflow-smart-shuttle-dispatcher.onrender.com)
 
@@ -406,13 +406,10 @@ Free services can stop after 15 minutes without traffic and take about a minute 
 **Author credit:**
  Mark Sabadosh
 
-**Sources reviewed:** `Project Guidelines --F26.pdf` (six pages, including the restrictions on page 3 and rubric on pages 4–6) and `Project_README_template.md`. Both were found in the parent Downloads folder and reviewed on December 5, 2026. The identical second template copy was also read.
+**My contributions and understanding:** I contributed to the initial parts of the code, selected the project problem, algorithm, data structure, and tools, and directed the project's development. I provided the GitHub repository, connected my GitHub and Render accounts, and approved publication and deployment. I have reviewed and understand the submitted code, including Merge Sort, input validation, recorded sorting steps, visualization, and tests. I can explain how the code works and remain responsible for the accuracy and integrity of my submission.
 
-The course permits AI use up to Level 4. The following record distinguishes existing acknowledgments from work completed in this session:
+**AI assistance (Level 4):** I used OpenAI ChatGPT/Codex for brainstorming and computational thinking planning, generating and revising substantial portions of the application code, tests and documentation, debugging, GitHub publication, and Render deployment. This included end-to-end coding assistance. Codex implemented the completed Merge Sort algorithm and the later application features described in [AI_CONTRIBUTIONS.md](AI_CONTRIBUTIONS.md). The automated test runs and deployment checks recorded in this README were performed by Codex using development tools.
 
-| Stage | AI contribution | Verification or review status |
-| --- | --- | --- |
-| Before this session | The original README credited ChatGPT with initial project brainstorming and computational thinking planning. | Retained from the existing project; the earlier conversation was not independently reviewed. |
-| December 5, 2026 — phase 1 | OpenAI Codex inspected the starter files, read the supplied guidelines and README templates, and expanded this plan with assumptions, stable tie handling, the flowchart, event recording design, complexity analysis, and proposed test cases. Codex also saved the user's requirements and phased development instructions in `AGENTS.md`. | Documentation prepared for student review. No application implementation, executed tests, demo screenshots, GitHub publication, or deployment was produced in this phase. |
+**Sources and project permission:** `Project Guidelines --F26.pdf` (six pages, including Level 4 permission on page 1, algorithm restrictions on page 3, and the rubric on pages 4–6), `Project_README_template.md`, and `Course Syllabus CISC121 002 Fall 2026.pdf` (page 8 assigns the project Level 4 and requires full disclosure and responsibility for accuracy and integrity). The guidelines and template were reviewed during development; the syllabus was reviewed on December 7, 2026. Course documents are referenced here, not redistributed in this repository.
 
-This record will be updated after each phase to name the code, tests, documentation, and debugging assistance actually provided. Student review or independent work will be credited only when confirmed.
+See [AI_CONTRIBUTIONS.md](AI_CONTRIBUTIONS.md) for the detailed record of student contributions, AI assistance, and actual verification.

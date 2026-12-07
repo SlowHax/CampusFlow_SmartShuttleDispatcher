@@ -2,7 +2,7 @@
 
 **Student:** Mark Sabadosh  
 **Course:** CISC 121, Queen's University  
-**Current status:** GitHub publication and Render deployment are complete and verified. Student review and final onQ submission remain pending.
+**Current status:** GitHub publication and Render deployment are complete and verified. Mark has confirmed his review and understanding of the code. Final onQ submission remains pending.
 
 The supplied `Project Guidelines --F26.pdf` specifies **onQ submission of a GitHub repository link and a Render app link** on page 1. Page 2 lists the repository deliverables; pages 4–6 describe the documentation and rubric. The separate README template's Hugging Face heading does not replace the PDF's Render requirement.
 
@@ -11,8 +11,8 @@ The supplied `Project Guidelines --F26.pdf` specifies **onQ submission of a GitH
 - [x] Include `app.py`, `merge_sort.py`, `test_merge_sort.py`, `requirements.txt`, `README.md`, and genuine screenshots.
 - [x] Explain the problem, Merge Sort choice, input rules, stable ties, four computational thinking pillars, flowchart, and complexity.
 - [x] Record actual expected/actual test results: 117 unit tests passed in the project environment and a fresh installation on December 5, 2026. Browser/API checks and screenshots are described in the README.
-- [x] Credit Mark Sabadosh and retain the README author/AI section exactly as requested. Subsequent contributions are summarized in [AI_CONTRIBUTIONS.md](AI_CONTRIBUTIONS.md).
-- [ ] Mark reviews the code, README, and public contribution record and can explain the main functions and stable tie rule. This review has not been confirmed.
+- [x] Credit Mark Sabadosh and disclose the full AI assistance in the README and [AI_CONTRIBUTIONS.md](AI_CONTRIBUTIONS.md). Mark explicitly approved updating the previously frozen acknowledgment.
+- [x] Mark confirms that he has reviewed and understands the code and can explain it, including Merge Sort, validation, recorded steps, and tests. Confirmation received December 7, 2026.
 
 ## 2. Publish to GitHub — Complete
 
