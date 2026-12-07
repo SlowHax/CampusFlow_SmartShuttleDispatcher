@@ -406,7 +406,21 @@ Free services can stop after 15 minutes without traffic and take about a minute 
 **Author credit:**
  Mark Sabadosh
 
-**My contributions and understanding:** I contributed to the initial parts of the code, selected the project problem, algorithm, data structure, and tools, and directed the project's development. I provided the GitHub repository, connected my GitHub and Render accounts, and approved publication and deployment. I have reviewed and understand the submitted code, including Merge Sort, input validation, recorded sorting steps, visualization, and tests. I can explain how the code works and remain responsible for the accuracy and integrity of my submission.
+**My contributions and understanding:**
+
+- **Project idea and purpose:** I chose CampusFlow — Smart Shuttle Dispatcher and the Shuttle Stop Crowd Ranking problem. I defined the goal of ranking campus stops by the number of people waiting and recommending where an additional shuttle should be sent. I requested both custom stop entry and editable generated samples so the application could demonstrate different situations.
+
+- **Initial project setup and coding:** I created the project folder and initial Python and documentation files, and contributed to the beginning parts of the code. This provided the starting point for the later AI-assisted implementation. My role continued through selecting requirements, giving feedback, and directing the development process.
+
+- **Algorithm, data, and tools:** I selected Merge Sort as the only sorting algorithm and a list of `(stop_name, crowd_count)` tuples as the data structure. I specified descending crowd counts and preservation of the original order when counts are equal. I also selected Gradio for the interface, Matplotlib for visualization, Python unittest for testing, GitHub for the repository, and Render for deployment.
+
+- **Development direction and interface feedback:** I requested a phased workflow with explanations and approval before moving to the next phase. I specified input validation, recorded algorithm steps, a bar chart, Previous/Next/Reset controls, step explanations, a final ranking, and a shuttle recommendation. I requested blue for dividing, orange for merging, and green for completion. During development, I also asked for a more visually pleasing and easier-to-use interface and approved the later playback, speed, and comparison-counter features.
+
+- **GitHub and Render setup:** I provided the existing GitHub repository, identified the correct account, connected my GitHub and Render accounts, and approved publication and deployment. These connections enabled Codex to carry out the uploads and deployment described in the AI assistance statement below.
+
+- **Code review and understanding:** I have reviewed and understand the submitted code and can explain how its parts work together. This includes the recursive split and base case in Merge Sort, merging larger crowd counts first, and choosing the left stop when counts are equal to preserve stability. I understand how input validation checks names and counts before sorting, how real execution events become independent snapshots, and how the interface replays those snapshots while keeping each user's state separate. I can also explain the purpose of the tests, including checks for ties, empty and single-element lists, invalid inputs, and navigation behavior.
+
+I remain responsible for the accuracy and integrity of my submission. The following acknowledgment and linked contribution record describe the AI assistance used throughout the project.
 
 **AI assistance (Level 4):** I used OpenAI ChatGPT/Codex for brainstorming and computational thinking planning, generating and revising substantial portions of the application code, tests and documentation, debugging, GitHub publication, and Render deployment. This included end-to-end coding assistance. Codex implemented the completed Merge Sort algorithm and the later application features described in [AI_CONTRIBUTIONS.md](AI_CONTRIBUTIONS.md). The automated test runs and deployment checks recorded in this README were performed by Codex using development tools.
 
