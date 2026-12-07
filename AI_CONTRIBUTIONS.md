@@ -1,0 +1,24 @@
+# CampusFlow — Development and AI Contribution Record
+
+**Student author:** Mark Sabadosh  
+**Course:** CISC 121, Queen's University
+
+The course permits AI use up to Level 4. This record describes assistance actually provided by OpenAI Codex. It supplements the preserved acknowledgment in the README. Student review or independent implementation is not claimed unless confirmed by the student.
+
+| Phase | Codex contribution | Verification performed |
+| --- | --- | --- |
+| Initial planning | Inspected starter files and the supplied guidelines/template; developed the computational thinking plan, input assumptions, stable tie policy, flowchart, complexity analysis, and proposed tests. | Read the six-page guidelines and README template. No execution results were claimed at that stage. |
+| Merge Sort | Implemented manual stable descending Merge Sort, independent execution snapshots, and sorting/history tests. | 22 tests passed; fixed an incorrect expected comparison count in an initial test. |
+| Input validation | Implemented parsing, bounded input rules, duplicate-name checks, random samples, and parser/integration tests. | Full suite reached 45 passing tests. |
+| Gradio interface | Built Blocks layout, recommendations, per-session state, and clearing behavior; configured local dependencies. | 61 tests and 10 browser checks passed. Fixed delayed edit events clearing newly computed results. |
+| Step visualization | Added Matplotlib charts, actual-event explanations, growing merge display, and Previous/Next/Reset. | 85 tests and 12 browser checks passed. Changed chart output from SVG to PNG after a browser rendering failure. |
+| Playback and visual design | Added Play/Pause/Replay, speed control, cumulative comparison counts, responsive cards, contrast, keyboard focus, and chart scrolling. | 103 tests and 16 browser checks passed, with additional desktop/mobile/dark layout checks. |
+| Comprehensive testing | Added 14 verification/regression tests; fixed paste/deletion handling using the textbox change event and matching-text guards. | 117 tests passed in the project environment and a fresh dependency installation. Checked 1,093 small inputs, seeded traces, comparison bounds, 12 new browser/API groups, and 16 rerun interface checks. |
+| Documentation | Organized the README, explained the worked example and rubric evidence, verified the flowchart/links, and prepared the submission checklist. | Checked 34 local links, rendered the Mermaid diagram, and executed the worked example. |
+| GitHub publication | Verified the intended account/repository, restored completed documentation after an older draft reappeared, preserved the current README author/AI section, uploaded source/tests/screenshots, and prepared this public contribution record. | The application downloaded from GitHub passed all 117 tests; 26 file hashes matched. Public README, screenshots, and Mermaid rendering were checked. |
+
+The application, tests, visual styling, documentation revisions, and debugging above received AI assistance. The student selected the project problem, algorithm, data structure, GUI/visualization/testing tools, deployment target, and phased workflow, and approved development steps and publication.
+
+Screenshots are actual browser captures, not generated mockups. Python's built-in sorting is used only as a testing reference. Browser automation tooling was used for verification and is not an application dependency.
+
+**Remaining work:** Render deployment and its verification, student review, and final onQ submission. Neither successful deployment nor submission is claimed here.
