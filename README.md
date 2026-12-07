@@ -424,6 +424,4 @@ I remain responsible for the accuracy and integrity of my submission. The follow
 
 **AI assistance (Level 4):** I used OpenAI ChatGPT/Codex for brainstorming and computational thinking planning, generating and revising substantial portions of the application code, tests and documentation, debugging, GitHub publication, and Render deployment. This included end-to-end coding assistance. Codex implemented the completed Merge Sort algorithm and the later application features described in [AI_CONTRIBUTIONS.md](AI_CONTRIBUTIONS.md). The automated test runs and deployment checks recorded in this README were performed by Codex using development tools.
 
-**Sources and project permission:** `Project Guidelines --F26.pdf` (six pages, including Level 4 permission on page 1, algorithm restrictions on page 3, and the rubric on pages 4–6), `Project_README_template.md`, and `Course Syllabus CISC121 002 Fall 2026.pdf` (page 8 assigns the project Level 4 and requires full disclosure and responsibility for accuracy and integrity). The guidelines and template were reviewed during development; the syllabus was reviewed on December 7, 2026. Course documents are referenced here, not redistributed in this repository.
-
 See [AI_CONTRIBUTIONS.md](AI_CONTRIBUTIONS.md) for the detailed record of student contributions, AI assistance, and actual verification.
