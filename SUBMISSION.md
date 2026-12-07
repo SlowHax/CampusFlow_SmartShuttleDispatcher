@@ -2,7 +2,7 @@
 
 **Student:** Mark Sabadosh  
 **Course:** CISC 121, Queen's University  
-**Current status:** Phase 9 is complete: the project is published on GitHub and verified from a fresh download. Render deployment and onQ submission are pending.
+**Current status:** GitHub publication is complete. Phase 10 is in progress: Render configuration is prepared and locally tested; a live deployment and onQ submission remain pending.
 
 The supplied `Project Guidelines --F26.pdf` specifies **onQ submission of a GitHub repository link and a Render app link** on page 1. Page 2 lists the repository deliverables; pages 4–6 describe the documentation and rubric. The separate README template's Hugging Face heading does not replace the PDF's Render requirement.
 
@@ -22,11 +22,13 @@ The supplied `Project Guidelines --F26.pdf` specifies **onQ submission of a GitH
 - [x] Record the actual repository URL in the README and below.
 - [x] Verify GitHub renders the README, three embedded screenshots, and Mermaid diagram; check local relative file/image links in the downloaded copy.
 - [x] Verify the public repository opens without signing in, so viewing it does not require an invitation.
-- [x] Download the published application and verify all 26 content hashes and 117 passing tests on December 7, 2026. Later status edits change documentation only.
+- [x] Download the published application and verify all 26 content hashes and 117 passing tests on December 7, 2026. The later Render startup changes are checked separately below.
 
-## 3. Deploy to Render — Following Phase
+## 3. Deploy to Render — In Progress
 
-- [ ] Connect the intended GitHub repository and configure a Python web service for this Gradio app, including its host/port and dependency installation.
+- [x] Prepare `render.yaml` for a Free Python web service, `.python-version` for Python 3.12.14, and the app's Render host/port settings.
+- [x] Rerun all 117 unit tests and verify a temporary server using Render-style environment settings locally. This is not verification of the hosted app.
+- [ ] Create or connect the Render service to the intended GitHub repository and verify its actual configuration.
 - [ ] Confirm any plan or cost choice before activating a paid service.
 - [ ] Deploy the intended revision successfully and record the real HTTPS Render URL in the README and below.
 - [ ] Open that URL in a fresh browser session and verify a normal ranking, a tie, an all-zero case, invalid input, sample generation, and clearing.
@@ -47,7 +49,7 @@ The supplied `Project Guidelines --F26.pdf` specifies **onQ submission of a GitH
 | --- | --- |
 | GitHub repository | [SlowHax/CampusFlow_SmartShuttleDispatcher](https://github.com/SlowHax/CampusFlow_SmartShuttleDispatcher) — public, published, and checked. |
 | Render application | Pending — not deployed yet. |
-| Published application verified | December 7, 2026 — fresh download, 26 matching files, 117 passing tests; subsequent changes are documentation only. |
+| Published application verified | December 7, 2026 — fresh download and 117 passing tests. Render startup changes also pass 117 tests and a local HTTP/API check; actual hosted checks remain pending. |
 | onQ submission confirmation | Pending — not submitted. |
 
 When the links have been verified, the submission text can follow this format, adjusted to the live assignment's fields:

@@ -1,5 +1,6 @@
 """CampusFlow's input validation, recommendations, and Gradio interface."""
 
+import os
 import random
 import textwrap
 
@@ -807,8 +808,16 @@ def create_theme():
 
 
 if __name__ == "__main__":
+    # Render needs to accept web requests on its assigned port.
+    # A normal local launch stays on this computer's loopback address.
+    server_name = "127.0.0.1"
+    if os.environ.get("RENDER") == "true":
+        server_name = "0.0.0.0"
+    server_port = int(os.environ.get("PORT", "7860"))
+
     app = build_app()
     app.launch(
+        server_name=server_name, server_port=server_port,
         share=False, inbrowser=False, theme=create_theme(), css=APP_CSS,
         footer_links=["gradio"],
     )

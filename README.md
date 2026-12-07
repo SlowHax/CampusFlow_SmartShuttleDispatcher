@@ -1,7 +1,7 @@
 # CampusFlow — Smart Shuttle Dispatcher
 
 **Course:** CISC 121, Queen's University  
-**Status:** Phase 9 complete: the project is published on GitHub and verified from a fresh download. All 117 unit tests passed on the downloaded application. Render deployment and onQ submission are pending.
+**Status:** GitHub publication is complete. Phase 10 is in progress: Render configuration is prepared and locally verified; the live deployment and onQ submission are still pending. All 117 unit tests pass.
 
 [Demo](#demo-screenshots) · [Run locally](#steps-to-run-locally) · [Computational thinking](#problem-breakdown--computational-thinking) · [Testing](#testing-and-verification) · [Submission checklist](SUBMISSION.md)
 
@@ -33,6 +33,8 @@ Additional testing evidence: [31-stop validation error](screenshots/phase7-valid
 | [merge_sort.py](merge_sort.py) | Manually sort tuples and record actual execution events independently of the interface. |
 | [test_merge_sort.py](test_merge_sort.py) | Run 117 unittest tests for sorting, validation, recommendations, history, charts, and playback. |
 | [requirements.txt](requirements.txt) | Pin the Gradio and Matplotlib runtime dependencies. |
+| [.python-version](.python-version) | Select the verified Python 3.12.14 runtime on Render. |
+| [render.yaml](render.yaml) | Describe the Free Python web service, build/start commands, and health check. |
 | [screenshots/](screenshots/) | Real browser captures used as visual evidence. |
 | [SUBMISSION.md](SUBMISSION.md) | Track GitHub, Render, and onQ hand-in steps. |
 | [AI_CONTRIBUTIONS.md](AI_CONTRIBUTIONS.md) | Summarize actual AI assistance and development verification. |
@@ -297,7 +299,9 @@ Browser testing found and verified fixes for delayed edit events erasing new ran
 | Responsive layout | Narrow viewports, long charts, Enter on Next | No page-wide overflow; internal scrolling and keyboard control. | Passed in observed Edge layouts. |
 | Fresh installation | Install only requirements; launch and call API | Tests pass; HTTP 200, correct ranking, PNG, next step. | Passed: 117 tests and launch/API checks. |
 
-On **December 7, 2026**, the published GitHub application was downloaded into a fresh temporary folder. All **26 files** matched their local Git blob hashes, and all **117 tests passed** from that download using the existing verified Python environment. The public repository opened without authentication; its README, three embedded screenshots, and Mermaid diagram rendered successfully in headless Edge. Subsequent changes update publication documentation and replace the local agent context file with a public contribution summary; application code and tests are unchanged.
+On **December 7, 2026**, the published GitHub application was downloaded into a fresh temporary folder. All **26 files** matched their local Git blob hashes, and all **117 tests passed** from that download using the existing verified Python environment. The public repository opened without authentication; its README, three embedded screenshots, and Mermaid diagram rendered successfully in headless Edge. During GitHub publication, changes after that tested download affected publication documentation and the public contribution record. The later Render startup change is verified separately below.
+
+After the Render startup configuration was added on **December 7, 2026**, all **117 unit tests passed again**. A temporary Windows server with `RENDER=true` and a supplied `PORT` bound to `0.0.0.0` and returned HTTP 200. Its API passed ranking/stable ties, recommendation, PNG chart, Next, separate-session, and invalid-input clearing checks. A launch check also confirmed that normal local use keeps `127.0.0.1:7860`. The Blueprint parsed and explicitly selected the Free plan. These checks emulate the hosting configuration locally; they do not claim a successful Render deployment.
 
 Other browsers/platforms and exhaustive accessibility coverage have not been verified. Render behavior must be tested after deployment. See [AI_CONTRIBUTIONS.md](AI_CONTRIBUTIONS.md) for the contribution and verification record.
 
@@ -354,6 +358,28 @@ Local `.python/`, `.venv/`, `.gradio/`, `.matplotlib/`, and `__pycache__/` folde
 - **Render deployment:** Not deployed yet.
 
 The supplied template names Hugging Face, but the professor's PDF requires **Render**. Submit both working links through **onQ** after publication and deployment checks. [SUBMISSION.md](SUBMISSION.md) tracks the remaining steps; onQ submission has not been performed.
+
+### Render Setup
+
+The repository includes a [Render Blueprint](render.yaml) and a [.python-version](.python-version) file. The Blueprint describes one web service and does not provision a database or disk. A real Render service still needs to be created or linked to this repository.
+
+| Setting | Value |
+| --- | --- |
+| GitHub repository | `SlowHax/CampusFlow_SmartShuttleDispatcher` |
+| Branch | `main` |
+| Service type / runtime | Web Service / Python |
+| Compute plan | Free |
+| Python version | `3.12.14`, selected by `.python-version` |
+| Build command | `pip install -r requirements.txt` |
+| Start command | `python app.py` |
+| Health check | `/` |
+| Environment | `MPLBACKEND=Agg`, `GRADIO_ANALYTICS_ENABLED=False` |
+
+`app.py` checks Render's `RENDER` environment variable. On Render it listens on `0.0.0.0`, allowing the hosting service to reach it, and reads the assigned `PORT`. Normal local use stays on `127.0.0.1` with default port 7860. Neither setting changes the sorting algorithm.
+
+Use the Render dashboard's Blueprint workflow with `render.yaml`, or create a Web Service with the same settings. Confirm the Free plan before deployment. After a successful deploy, test the actual HTTPS app URL and add it above; do not submit a localhost address as the deployed link.
+
+Free services can stop after 15 minutes without traffic and take about a minute to restart on the next visit. A restart loses session data, so enter or generate a new sample when needed. References: [Render web services](https://render.com/docs/web-services), [Python versions](https://render.com/docs/python-version), [Blueprint fields](https://render.com/docs/blueprint-spec), and [Free service behavior](https://render.com/docs/free).
 
 ## Rubric Evidence Guide
 

@@ -1,0 +1,15 @@
+# Render reads this file when creating a Blueprint from the repository.
+services:
+  - type: web
+    name: campusflow-smart-shuttle-dispatcher
+    runtime: python
+    plan: free
+    branch: main
+    buildCommand: pip install -r requirements.txt
+    startCommand: python app.py
+    healthCheckPath: /
+    envVars:
+      - key: MPLBACKEND
+        value: Agg
+      - key: GRADIO_ANALYTICS_ENABLED
+        value: "False"
