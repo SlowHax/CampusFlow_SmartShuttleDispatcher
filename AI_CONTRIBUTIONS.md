@@ -21,8 +21,3 @@ The project permits AI use up to Level 4, including end-to-end coding assistance
 | Documentation | Organized the README, explained the worked example and rubric evidence, verified the flowchart/links, and prepared the submission checklist. | Checked 34 local links, rendered the Mermaid diagram, and executed the worked example. |
 | Final acknowledgment review | Read the syllabus and rechecked the project guidelines, then updated the acknowledgment with Mark's explicit permission to disclose the full AI assistance and his confirmed initial coding contribution and understanding. | Compared the disclosure with the development record. A source audit passed the documented algorithm restrictions. No application code changed, and the unit/browser suites were not rerun for these documentation edits. |
 
-Substantial portions of the completed application, tests, visual styling, documentation revisions, and debugging above were generated or revised with AI assistance. The original README also credited earlier ChatGPT brainstorming and computational thinking support. The automated tests and browser/deployment checks in this record were executed by Codex using development tools.
-
-Screenshots are actual browser captures, not generated mockups. Python's built-in sorting is used only as a testing reference. Browser automation tooling was used for verification and is not an application dependency.
-
-**Remaining work:** Final onQ submission. GitHub publication and Render deployment are verified, and Mark has confirmed his review and understanding. The project has not yet been submitted through onQ.
