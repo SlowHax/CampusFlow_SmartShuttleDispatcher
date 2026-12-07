@@ -2,7 +2,7 @@
 
 **Student:** Mark Sabadosh  
 **Course:** CISC 121, Queen's University  
-**Current status:** GitHub publication is complete. Phase 10 is in progress: Render configuration is prepared and locally tested; a live deployment and onQ submission remain pending.
+**Current status:** GitHub publication and Render deployment are complete and verified. Student review and final onQ submission remain pending.
 
 The supplied `Project Guidelines --F26.pdf` specifies **onQ submission of a GitHub repository link and a Render app link** on page 1. Page 2 lists the repository deliverables; pages 4–6 describe the documentation and rubric. The separate README template's Hugging Face heading does not replace the PDF's Render requirement.
 
@@ -24,22 +24,22 @@ The supplied `Project Guidelines --F26.pdf` specifies **onQ submission of a GitH
 - [x] Verify the public repository opens without signing in, so viewing it does not require an invitation.
 - [x] Download the published application and verify all 26 content hashes and 117 passing tests on December 7, 2026. The later Render startup changes are checked separately below.
 
-## 3. Deploy to Render — In Progress
+## 3. Deploy to Render — Complete
 
 - [x] Prepare `render.yaml` for a Free Python web service, `.python-version` for Python 3.12.14, and the app's Render host/port settings.
 - [x] Rerun all 117 unit tests and verify a temporary server using Render-style environment settings locally. This is not verification of the hosted app.
-- [ ] Create or connect the Render service to the intended GitHub repository and verify its actual configuration.
-- [ ] Confirm any plan or cost choice before activating a paid service.
-- [ ] Deploy the intended revision successfully and record the real HTTPS Render URL in the README and below.
-- [ ] Open that URL in a fresh browser session and verify a normal ranking, a tie, an all-zero case, invalid input, sample generation, and clearing.
-- [ ] Verify the deployed chart, Previous/Next/Reset, Play/Pause/Replay, speed control, comparison count, and independent sessions.
-- [ ] Check the narrow layout and document the actual deployment test results. Local tests alone do not establish deployed behavior.
-- [ ] Publish the final README with both working links, and check them again from GitHub.
+- [x] Create or connect the Render service to the intended GitHub repository and verify its actual configuration.
+- [x] Verify the service uses the Free compute plan. No paid service was activated.
+- [x] Deploy the intended revision successfully and record the real HTTPS Render URL in the README and below.
+- [x] Open that URL in a fresh browser session and verify a normal ranking, a tie, an all-zero case, invalid input, sample generation, and clearing.
+- [x] Verify the deployed chart, Previous/Next/Reset, Play/Pause/Replay, speed control, comparison count, and independent sessions.
+- [x] Check the narrow layout and document the actual deployment test results. Local tests alone do not establish deployed behavior.
+- [x] Publish the final README with both working links, and check them again from GitHub.
 
 ## 4. Submit Through onQ
 
 - [ ] Open the current CISC 121 project assignment in onQ and check its deadline and any additional instructor announcements or required fields. Those details are not included in the supplied PDF.
-- [ ] Confirm both links below are final and accessible; replace every pending value before submission.
+- [x] Confirm the GitHub and Render links below are final and accessible. Reopen both before submitting.
 - [ ] Submit the GitHub repository URL and Render app URL in the fields or format requested by onQ. If the live assignment asks for additional files, include those too.
 - [ ] Complete any final confirmation step and retain the onQ receipt or submission confirmation. Only mark the project submitted after that evidence is visible.
 
@@ -48,8 +48,8 @@ The supplied `Project Guidelines --F26.pdf` specifies **onQ submission of a GitH
 | Item | Value |
 | --- | --- |
 | GitHub repository | [SlowHax/CampusFlow_SmartShuttleDispatcher](https://github.com/SlowHax/CampusFlow_SmartShuttleDispatcher) — public, published, and checked. |
-| Render application | Pending — not deployed yet. |
-| Published application verified | December 7, 2026 — fresh download and 117 passing tests. Render startup changes also pass 117 tests and a local HTTP/API check; actual hosted checks remain pending. |
+| Render application | [CampusFlow](https://campusflow-smart-shuttle-dispatcher.onrender.com) — live, Free plan, verified December 7, 2026. |
+| Published application verified | December 7, 2026 — fresh download and 117 passing tests. Render startup changes also pass 117 tests and a local HTTP/API check; the live deployment passed 16 browser groups and additional HTTP/API checks. |
 | onQ submission confirmation | Pending — not submitted. |
 
 When the links have been verified, the submission text can follow this format, adjusted to the live assignment's fields:
@@ -59,8 +59,8 @@ Mark Sabadosh — CISC 121
 CampusFlow — Smart Shuttle Dispatcher
 Problem: Shuttle Stop Crowd Ranking
 Algorithm: Stable descending Merge Sort
-GitHub repository: [insert the verified repository URL]
-Render application: [insert the verified Render URL]
+GitHub repository: https://github.com/SlowHax/CampusFlow_SmartShuttleDispatcher
+Render application: https://campusflow-smart-shuttle-dispatcher.onrender.com
 ```
 
 Do not submit `localhost` or `127.0.0.1` as the Render link; those addresses open only the local preview.

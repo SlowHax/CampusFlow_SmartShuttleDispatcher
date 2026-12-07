@@ -1,7 +1,9 @@
 # CampusFlow — Smart Shuttle Dispatcher
 
 **Course:** CISC 121, Queen's University  
-**Status:** GitHub publication is complete. Phase 10 is in progress: Render configuration is prepared and locally verified; the live deployment and onQ submission are still pending. All 117 unit tests pass.
+**Status:** GitHub publication and Render deployment are complete. All 117 local unit tests passed; the live app passed 16 browser check groups and additional HTTP/API checks on December 7, 2026. Student review and onQ submission remain pending.
+
+**Live app:** [Open CampusFlow](https://campusflow-smart-shuttle-dispatcher.onrender.com)
 
 [Demo](#demo-screenshots) · [Run locally](#steps-to-run-locally) · [Computational thinking](#problem-breakdown--computational-thinking) · [Testing](#testing-and-verification) · [Submission checklist](SUBMISSION.md)
 
@@ -13,15 +15,17 @@ Data is entered manually or generated for demonstration; no CSV/JSON files or ex
 
 ## Demo Screenshots
 
-These are genuine local browser captures. The first two use the four-stop example below; the completed run uses A 1/B 2.
+These are genuine captures of the live Render app on December 7, 2026. The first two use the four-stop example below; the completed run uses A 1/B 2.
 
-![CampusFlow with dispatch results beside the sorting player, speed control, and comparison count](screenshots/phase6-desktop.png)
+![CampusFlow with dispatch results beside the sorting player, speed control, and comparison count](screenshots/render-desktop.png)
 
-![CampusFlow building a merged group with orange bars and one of five comparisons displayed](screenshots/phase6-merging.png)
+![CampusFlow building a merged group with orange bars and one of five comparisons displayed](screenshots/render-merging.png)
 
-![CampusFlow completing a two-stop playback and offering Replay](screenshots/phase6-completed.png)
+![CampusFlow completing a two-stop playback and offering Replay](screenshots/render-completed.png)
 
-[Initial guidance](screenshots/phase6-empty.png) · [390-pixel layout](screenshots/phase6-mobile.png) · [Dark appearance](screenshots/phase6-dark.png) · [Input validation](screenshots/phase6-validation.png).
+[Live Render app at 390 pixels](screenshots/render-mobile.png).
+
+Earlier local captures: [Initial guidance](screenshots/phase6-empty.png) · [390-pixel layout](screenshots/phase6-mobile.png) · [Dark appearance](screenshots/phase6-dark.png) · [Input validation](screenshots/phase6-validation.png).
 
 Additional testing evidence: [31-stop validation error](screenshots/phase7-validation.png) · [All four input limits together](screenshots/phase7-boundaries.png) · [320-pixel layout and keyboard focus](screenshots/phase7-narrow.png).
 
@@ -303,7 +307,9 @@ On **December 7, 2026**, the published GitHub application was downloaded into a 
 
 After the Render startup configuration was added on **December 7, 2026**, all **117 unit tests passed again**. A temporary Windows server with `RENDER=true` and a supplied `PORT` bound to `0.0.0.0` and returned HTTP 200. Its API passed ranking/stable ties, recommendation, PNG chart, Next, separate-session, and invalid-input clearing checks. A launch check also confirmed that normal local use keeps `127.0.0.1:7860`. The Blueprint parsed and explicitly selected the Free plan. These checks emulate the hosting configuration locally; they do not claim a successful Render deployment.
 
-Other browsers/platforms and exhaustive accessibility coverage have not been verified. Render behavior must be tested after deployment. See [AI_CONTRIBUTIONS.md](AI_CONTRIBUTIONS.md) for the contribution and verification record.
+On **December 7, 2026**, Render deployed [commit `155af163`](https://github.com/SlowHax/CampusFlow_SmartShuttleDispatcher/commit/155af163c5747e3a901e081c6db88572ef4e1784) successfully on its **Free Python web service in Ohio**. The public HTTPS URL returned HTTP 200. **All 16 hosted headless Edge browser check groups passed**, covering ranking/recommendation, actual PNG phase colors, merge explanations, Previous/Next/Reset, Play/Pause/Replay, speed selection, comparison counts, stable ties, invalid/empty input, sample generation, clearing, a single zero-count stop, literal labels, independent sessions, 390-pixel scrolling/keyboard navigation, the 30-stop chart, and dark appearance. Additional live API checks passed for all-zero input, five invalid-input cases, separate sessions, and full 30-row output. No JavaScript errors occurred in the observed desktop session. Screenshots above were captured from this deployment.
+
+The full unittest suite was run locally; these hosted checks exercise the actual deployed app over HTTPS. Playback includes network, queue, and rendering time, so the speed setting is not a timing guarantee. Other browsers and exhaustive accessibility/load testing remain unverified. See [AI_CONTRIBUTIONS.md](AI_CONTRIBUTIONS.md) for the contribution and verification record.
 
 ## Steps to Run Locally
 
@@ -355,13 +361,13 @@ Local `.python/`, `.venv/`, `.gradio/`, `.matplotlib/`, and `__pycache__/` folde
 ## GitHub Repository and Render Link
 
 - **GitHub repository:** [SlowHax/CampusFlow_SmartShuttleDispatcher](https://github.com/SlowHax/CampusFlow_SmartShuttleDispatcher). Published and verified on December 7, 2026.
-- **Render deployment:** Not deployed yet.
+- **Render deployment:** [CampusFlow — Smart Shuttle Dispatcher](https://campusflow-smart-shuttle-dispatcher.onrender.com). Live and verified on December 7, 2026.
 
 The supplied template names Hugging Face, but the professor's PDF requires **Render**. Submit both working links through **onQ** after publication and deployment checks. [SUBMISSION.md](SUBMISSION.md) tracks the remaining steps; onQ submission has not been performed.
 
 ### Render Setup
 
-The repository includes a [Render Blueprint](render.yaml) and a [.python-version](.python-version) file. The Blueprint describes one web service and does not provision a database or disk. A real Render service still needs to be created or linked to this repository.
+The live service was created directly through Render using the settings below. The [.python-version](.python-version) file pins the runtime. The optional [Render Blueprint](render.yaml) is an alternative setup template; it does not manage the existing service. No database or persistent disk is required.
 
 | Setting | Value |
 | --- | --- |
@@ -369,15 +375,17 @@ The repository includes a [Render Blueprint](render.yaml) and a [.python-version
 | Branch | `main` |
 | Service type / runtime | Web Service / Python |
 | Compute plan | Free |
+| Region | Ohio |
+| Automatic deployment | Enabled for commits to `main` |
 | Python version | `3.12.14`, selected by `.python-version` |
 | Build command | `pip install -r requirements.txt` |
 | Start command | `python app.py` |
-| Health check | `/` |
+| Health check | Render default TCP readiness check; public `/` verified over HTTPS |
 | Environment | `MPLBACKEND=Agg`, `GRADIO_ANALYTICS_ENABLED=False` |
 
 `app.py` checks Render's `RENDER` environment variable. On Render it listens on `0.0.0.0`, allowing the hosting service to reach it, and reads the assigned `PORT`. Normal local use stays on `127.0.0.1` with default port 7860. Neither setting changes the sorting algorithm.
 
-Use the Render dashboard's Blueprint workflow with `render.yaml`, or create a Web Service with the same settings. Confirm the Free plan before deployment. After a successful deploy, test the actual HTTPS app URL and add it above; do not submit a localhost address as the deployed link.
+To reproduce this deployment in a new workspace, create a Web Service with the settings above, or use the Blueprint workflow with `render.yaml`. The Blueprint additionally enables HTTP health checks on `/` and uses Render's default region unless configured otherwise. Use the existing service for this submitted project. Its code comes from `main`; documentation-only commits can include `[skip render]` to avoid an unnecessary rebuild.
 
 Free services can stop after 15 minutes without traffic and take about a minute to restart on the next visit. A restart loses session data, so enter or generate a new sample when needed. References: [Render web services](https://render.com/docs/web-services), [Python versions](https://render.com/docs/python-version), [Blueprint fields](https://render.com/docs/blueprint-spec), and [Free service behavior](https://render.com/docs/free).
 
@@ -390,7 +398,7 @@ Free services can stop after 15 minutes without traffic and take about a minute 
 | Solving the Problem | 5 | [Input rules](#assumptions-and-preconditions), [worked example](#worked-example), ranking, recommendation. |
 | GUI | 2 | [Usage](#using-the-gradio-interface), controls, session state, and [screenshots](#demo-screenshots). |
 | Testing and Verification | 3 | [Expected/actual results](#testing-and-verification), unittest source, and screenshots. |
-| Documentation | 3 | Setup, explanations, sources, author credit, and [links](#github-repository-and-render-link); Render remains pending. |
+| Documentation | 3 | Setup, explanations, sources, author credit, and [links](#github-repository-and-render-link); GitHub and Render are published and verified. |
 | **Total** | **20** | Evidence map only; the instructor determines the grade. |
 
 ## Author & AI Acknowledgment
